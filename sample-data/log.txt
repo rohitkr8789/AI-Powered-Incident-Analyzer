@@ -1,0 +1,9 @@
+Database timeout in payment-service due to JDBC pool exhaustion.
+
+Kafka consumer lag detected in order-service.
+
+Redis connection failure in session-service.
+
+CPU spike detected in notification-service.
+
+MySQL deadlock issue in billing-service.

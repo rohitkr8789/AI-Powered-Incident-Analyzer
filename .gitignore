@@ -1,0 +1,7 @@
+.metadata/
+.idea/
+.vscode/
+__pycache__/
+target/
+.env
+*.log
